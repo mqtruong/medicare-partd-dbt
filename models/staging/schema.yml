@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: stg_partd_prescribers
+    description: "Cleaned and renamed Medicare Part D prescriber data from CMS"
+    columns:
+      - name: prescriber_npi
+        description: "Unique prescriber identifier"
+        data_tests:
+          - not_null
+      - name: generic_name
+        description: "Generic drug name"
+        data_tests:
+          - not_null
+      - name: total_drug_cost
+        description: "Total drug cost for this prescriber and drug"
+        data_tests:
+          - not_null
+      - name: total_claims
+        description: "Total claims filed for this prescriber and drug"
+        data_tests:
+          - not_null
