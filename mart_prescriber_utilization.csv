@@ -1,0 +1,441 @@
+prescriber_npi,prescriber_last_name,prescriber_first_name,prescriber_city,prescriber_state,prescriber_specialty,unique_drugs_prescribed,total_claims,total_beneficiaries,total_drug_cost,cost_per_claim
+1003001678,Eirich,Rebecca,Turnersville,NJ,Nurse Practitioner,8,208.0,93.0,13014.13,62.57
+1003001785,Jones,Jaclyn,Tulsa,OK,Orthopedic Surgery,7,503.0,414.0,4563.41,9.07
+1003002510,Degraff,Thomas,Little Rock Afb,AR,General Practice,1,12.0,,36.53,3.04
+1003002858,Gibson,Amy,Plainfield,NJ,Nurse Practitioner,8,142.0,11.0,10051.759999999998,70.79
+1003005109,Fettman,Nicholas,Oxnard,CA,Otolaryngology,6,140.0,47.0,3637.9,25.99
+1003006529,Lee,Joon,Brooklyn,NY,Dentist,4,336.0,226.0,724.25,2.16
+1003006958,Farrar,David,Ord,NE,Physician Assistant,6,133.0,129.0,767.12,5.77
+1003007170,Danciu,Sorin,Chicago,IL,Cardiology,37,3067.0,899.0,1140896.7899999998,371.99
+1003007477,Abdow,Kimberly,Worcester,MA,Nurse Practitioner,61,8792.0,1342.0,683290.2100000001,77.72
+1003016809,Baumgardner,Zachary,Reno,NV,Family Practice,104,5808.0,1654.0,451409.1500000001,77.72
+1003019381,Koo,Wah Wai,Houston,TX,Dentist,2,45.0,21.0,160.95,3.58
+1003020975,Bhagavatula,Sowjanya,Woodbridge,VA,Internal Medicine,74,3427.0,973.0,118359.38999999996,34.54
+1003022211,Bolur,Steve,West Los Angeles,CA,Dentist,1,13.0,,71.58,5.51
+1003023706,Nguyen,Van-Anh,Annandale,VA,Family Practice,39,2062.0,594.0,18425.29,8.94
+1003023722,Dison,Julia,Miami Shores,FL,Dentist,1,11.0,,26.73,2.43
+1003024589,Santiago,Anayansi,Aguada,PR,Dentist,5,161.0,149.0,1020.99,6.34
+1003026287,Branham,Norma,Charlottesville,VA,Nurse Practitioner,1,13.0,,121.68,9.36
+1003027392,Curt,Bradford,West Chester,OH,Neurosurgery,2,47.0,39.0,268.76,5.72
+1003027400,Hansen,Jace,Boise,ID,Dentist,7,416.0,360.0,1195.75,2.87
+1003028838,Sciotto,Joseph,Jamesport,NY,Dentist,3,102.0,93.0,324.06000000000006,3.18
+1003028903,Miller,Scott,Troutville,VA,Dentist,2,112.0,90.0,245.4,2.19
+1003008533,Sabodash,Valeriy,Sarasota,FL,Neurology,72,5196.0,1173.0,3240901.68,623.73
+1003009853,Dunn,Grace,Bell,FL,Family Practice,159,10437.0,3094.0,760559.9800000001,72.87
+1003010893,Hatchette,Andrea,Carrollton,TX,Urology,15,1116.0,466.0,40267.66,36.08
+1003010950,Arthur,Kristine,Fountain Valley,CA,Internal Medicine,40,1514.0,501.0,38351.329999999994,25.33
+1003011172,Khullar,Sonia,Los Angeles,CA,Dentist,3,75.0,61.0,233.45999999999998,3.11
+1003013947,Otto,Robert,Nashville,TN,Orthopedic Surgery,18,825.0,639.0,12884.78,15.62
+1003014267,Mehrazin,Reza,New York,NY,Urology,2,65.0,26.0,5730.59,88.16
+1003014986,Yuzefovich,Michael,Vienna,VA,Obstetrics & Gynecology,1,11.0,,656.92,59.72
+1003002106,Castro Cordoba,Juan Luis,Boynton Beach,FL,Psychiatry,42,2464.0,404.0,133520.40999999997,54.19
+1003006503,Jegede,Olugbemiga,Greensboro,NC,Internal Medicine,1,35.0,17.0,521.32,14.89
+1003006651,Homan,Zena,Fargo,ND,Obstetrics & Gynecology,2,46.0,13.0,4604.7699999999995,100.1
+1003017138,Herrman,Alan,Valley Center,KS,Dentist,2,132.0,82.0,203.83,1.54
+1003017393,Schroeder,Anna,Fort Worth,TX,Emergency Medicine,5,140.0,139.0,835.21,5.97
+1003017963,Todd,Joshua,Knoxville,TN,Cardiology,45,5420.0,1744.0,1103825.06,203.66
+1003018102,Cotter,Daniel,Williamsville,NY,Ophthalmology,34,4576.0,1920.0,953958.5599999998,208.47
+1003018383,Collins,Rodney,Redlands,CA,Dentist,1,16.0,11.0,60.93,3.81
+1003020223,Todd,David,Sonoma,CA,Optometry,4,141.0,46.0,4450.320000000001,31.56
+1003020595,Simmons,Barron,Athens,GA,Dentist,4,101.0,77.0,326.32,3.23
+1003020678,Pineyro,Alfonso,Monroe,WA,Dentist,3,100.0,92.0,482.78,4.83
+1003022039,Kammeyer,Gregory,Sun City West,AZ,Dentist,6,152.0,103.0,354.77,2.33
+1003022831,Chehayeb,Hassan,Washington,DC,Dentist,1,18.0,13.0,49.65,2.76
+1003025206,Azzarelli,Magdalena,San Jose,CA,Dentist,1,14.0,12.0,110.03,7.86
+1003025503,Konstantinova,Svetlana,Elizabeth,NJ,Dentist,1,11.0,11.0,25.55,2.32
+1003026329,Razdan,Rishi,Jacksonville,FL,Interventional Radiology,7,404.0,246.0,8794.85,21.77
+1003026469,Jacobson,Tatiana,Austin,TX,Hospitalist,2,57.0,53.0,294.51,5.17
+1003029430,Lehr,Austin,Overland Park,KS,General Surgery,2,57.0,55.0,332.02,5.82
+1003029927,Ling,Shen,Torrance,CA,Dentist,4,397.0,279.0,2215.3,5.58
+1003007592,Miller,Carolyn,Johnsonburg,PA,Physician Assistant,86,3856.0,848.0,354528.34999999974,91.94
+1003011560,Chang,Emily,Atlantic,IA,Obstetrics & Gynecology,6,237.0,69.0,15047.8,63.49
+1003011578,Richardson,Gaa,Hickory,NC,Gastroenterology,22,1436.0,666.0,106229.71999999996,73.98
+1003012063,Nwaogwugwu,Uzoamaka,Washington,DC,Nephrology,45,1299.0,265.0,156348.66999999998,120.36
+1003012733,Gannon,Lauren,Pleasant Hill,CA,Internal Medicine,71,2765.0,705.0,95695.04999999999,34.61
+1003012915,John,Jayashree,Columbus,GA,Psychiatry,50,4523.0,671.0,387102.89,85.59
+1003012931,Lopez,Niceto,Walnut Creek,CA,Internal Medicine,136,6872.0,819.0,443605.33,64.55
+1003013715,Wang,Roberta,Vallejo,CA,Physical Medicine and Rehabilitation,2,55.0,15.0,2889.9,52.54
+1003006354,Chelson,Debora,Tucson,AZ,Naturopath,1,11.0,,78.58,7.14
+1003006610,Rule,Cindi,Ireton,IA,Nurse Practitioner,72,3006.0,413.0,134973.60000000003,44.9
+1003007030,Peck,Daniel,Poulsbo,WA,Dentist,2,70.0,53.0,325.65,4.65
+1003016775,Diaz Hernandez,Antonio,San Juan,PR,Nephrology,36,1594.0,308.0,278866.12000000005,174.95
+1003017468,Smith,Ryan,Augusta,GA,Ophthalmology,24,2670.0,1193.0,232262.43000000002,86.99
+1003018037,Nadler,Melanie,Marietta,GA,Dentist,1,30.0,25.0,82.28,2.74
+1003020389,Orenstein,Herbert,Seattle,WA,Psychiatry & Neurology,19,497.0,,11841.25,23.83
+1003020538,Brown,Colleen,Voorhees,NJ,Physician Assistant,19,880.0,236.0,344056.15,390.97
+1003021205,Amundsen,Dean,Camarillo,CA,Optometry,15,510.0,179.0,148037.62,290.27
+1003022682,Shah,Maulik,Fresno,CA,Internal Medicine,3,48.0,36.0,116.28,2.42
+1003022823,Schuster,Lindsey,Mount Sinai,NY,Emergency Medicine,13,564.0,535.0,6702.69,11.88
+1003023284,Mcelroy,Allegra,Mashpee,MA,Nurse Practitioner,43,1681.0,590.0,116422.83000000003,69.26
+1003023581,Hingorani,Jaideep,Port Charlotte,FL,Nephrology,60,3914.0,1281.0,1061757.5100000002,271.27
+1003029034,Bowen,Joseph,Post Falls,ID,Orthopedic Surgery,4,133.0,77.0,284.83,2.14
+1003029562,Swallow,Nicole,Hershey,PA,Internal Medicine,1,11.0,,239.46,21.77
+1003029869,Mehta,Neeraj,Alabaster,AL,Cardiology,60,6886.0,2005.0,776446.5100000004,112.76
+1003030693,Maddox,William,Birmingham,AL,Cardiology,3,75.0,11.0,42846.96000000001,571.29
+1003009440,Vontela,Rekha,Antioch,CA,Dentist,1,26.0,20.0,95.75,3.68
+1003009986,Vandongen,Danique,Katy,TX,Physical Medicine and Rehabilitation,37,972.0,778.0,31762.610000000004,32.68
+1003011040,Chitkara,Archana,Hilliard,OH,Optometry,3,90.0,25.0,820.33,9.11
+1003011800,Blomeier,Herman,Skokie,IL,Endocrinology,33,3113.0,780.0,1427918.01,458.7
+1003011891,Spira,Etan,Belleville,NJ,Gastroenterology,19,880.0,329.0,403453.3,458.47
+1003011917,Chong,Nyen,Silver Spring,MD,Thoracic Surgery,1,21.0,17.0,148.52,7.07
+1003011982,Deeb,Liliane,Staten Island,NY,Gastroenterology,10,465.0,188.0,26524.079999999998,57.04
+1003012204,Clair,Charles,Rupert,ID,Family Practice,1,14.0,14.0,62.24,4.45
+1003013582,Haggerty,Treah,Morgantown,WV,Family Practice,8,177.0,30.0,37989.2,214.63
+1003014523,Cotwright,Antonia,Redondo Beach,CA,Obstetrics & Gynecology,1,21.0,11.0,1019.34,48.54
+1003014911,Berger,John,Greeley,CO,Pulmonary Disease,18,516.0,119.0,525564.81,1018.54
+1003015116,Chhabra,Darshika,Oak Lawn,IL,Nephrology,25,864.0,159.0,82458.16999999998,95.44
+1003015124,Evert,Jessica,Boise,ID,Family Practice,37,1013.0,105.0,42732.799999999996,42.18
+1003015496,Wiltbank,Kenneth,Lake Oswego,OR,Dentist,1,25.0,23.0,70.14,2.81
+1003000720,Hernandez,Otniel,Fort Myers,FL,Nurse Practitioner,2,26.0,26.0,404.46999999999997,15.56
+1003002379,Shrestha,Salona,Portland,OR,Internal Medicine,5,72.0,11.0,13484.75,187.29
+1003006941,Pahls,Christian,Coquille,OR,Dentist,1,69.0,57.0,253.34,3.67
+1003007048,Fereidouni,Sam,Scottsdale,AZ,Family Practice,100,5573.0,1709.0,1719309.0899999999,308.51
+1003007345,Harlow,Michael,Minneapolis,MN,Psychiatry,2,37.0,28.0,443.47,11.99
+1003007469,Ozuna,Eduardo,New Braunfels,TX,Pain Management,17,871.0,275.0,40601.47,46.61
+1003016791,Blank,Stephen,Port Saint Lucie,FL,Dentist,1,55.0,45.0,184.71,3.36
+1003017054,Cho,Peter,Ames,IA,Oral Surgery (Dentist only),5,402.0,364.0,1384.75,3.44
+1003017757,Dekker,Elizabeth,Sharon,CT,Dentist,3,49.0,30.0,311.51,6.36
+1003019092,Hawthorne,Kristen,Austin,TX,Ophthalmology,30,4896.0,2407.0,724255.6000000001,147.93
+1003019209,Nair,Deepak,Peoria,IL,Critical Care (Intensivists),4,82.0,,2460.68,30.01
+1003019365,Nguyen,Timothy,Milpitas,CA,Oral Surgery (Dentist only),6,315.0,261.0,1799.61,5.71
+1003023201,Eckstein,Christopher,Durham,NC,Neurology,33,968.0,114.0,745815.9299999999,770.47
+1003023813,Castro Gonzalez,Joyce,Guaynabo,PR,Physical Medicine and Rehabilitation,4,133.0,45.0,1721.8000000000002,12.95
+1003024365,Omalley,Rika,Philadelphia,PA,Emergency Medicine,3,60.0,59.0,175.17000000000002,2.92
+1003025172,Pish,Christina,Hixson,TN,Optometry,5,102.0,23.0,9883.559999999998,96.9
+1003025875,Davol,Patrick,Medford,OR,Urology,26,1768.0,764.0,250114.18999999997,141.47
+1003027939,Isaacson,Todd,Shenandoah,IA,Family Practice,133,7133.0,1295.0,572144.0499999998,80.21
+1003030297,Foster,Wendy,Plano,TX,Nurse Practitioner,14,2850.0,974.0,1117132.49,391.98
+1003030578,Hux,Frank,Hattiesburg,MS,Neurosurgery,5,133.0,80.0,827.4000000000001,6.22
+1003009119,Mohler,Troy,Lovettsville,VA,Family Practice,72,3167.0,707.0,345156.4600000001,108.99
+1003009176,Spragg,Cheryl,Stuart,FL,Physician Assistant,2,28.0,22.0,399.34000000000003,14.26
+1003010117,Egar,John,Florence,OR,Internal Medicine,44,1116.0,23.0,33070.09,29.63
+1003010679,Kahlon,Summerpal,Cocoa Beach,FL,Infectious Disease,1,12.0,,113.08,9.42
+1003013004,Dajani,Asma,Hilliard,OH,Family Practice,28,585.0,209.0,44783.50000000001,76.55
+1003013301,Santiago-Doyle,Valerie,Austin,TX,Dentist,1,14.0,12.0,34.98,2.5
+1003013533,Cioffi,George,New York,NY,Ophthalmology,23,1755.0,562.0,265795.82,151.45
+1003013632,Quinlan,Maureen,Columbia,SC,Podiatry,8,446.0,201.0,10627.13,23.83
+1003015439,Canetta,Pietro,New York,NY,Nephrology,9,160.0,,41756.96,260.98
+1003015454,Monteau,Lance,San Marcos,TX,Internal Medicine,120,7745.0,2648.0,577044.7999999999,74.51
+1003000142,Khalil,Rashid,Toledo,OH,Anesthesiology,24,1838.0,855.0,52786.53000000001,28.72
+1003000530,Semonche,Amanda,Quakertown,PA,Internal Medicine,117,7309.0,1563.0,411182.89000000013,56.26
+1003000738,Zumwalt,Juliette,Houston,TX,Physician Assistant,1,27.0,17.0,40.49,1.5
+1003002072,Gotesman,Alexander,Hamilton,NJ,Urology,7,347.0,188.0,4056.0299999999997,11.69
+1003002643,Bradt,Carie,Rochester,NY,Physician Assistant,7,318.0,271.0,879.4699999999999,2.77
+1003003609,Pakkivenkata,Uma,Dallas,TX,Nephrology,19,753.0,229.0,136825.02,181.71
+1003003633,Slaughter,Lisa,Somersworth,NH,Dentist,1,20.0,16.0,53.11,2.66
+1003003963,Farahani,Cyrus,Smithville,TX,Emergency Medicine,2,34.0,34.0,217.77999999999997,6.41
+1003004771,Riggle,Erin,Littleton,CO,Critical Care (Intensivists),14,723.0,209.0,435972.96,603.01
+1003005372,Padro-Guzman,Jesuel,New York,NY,Physical Medicine and Rehabilitation,5,97.0,,1587.78,16.37
+1003007295,Uzowulu,Obinna,San Antonio,TX,Family Practice,6,84.0,,20720.649999999998,246.67
+1003007352,Barker,Avis,Granger,IN,Dentist,2,69.0,54.0,262.75,3.81
+1003016916,Nicholson,Benjamin,Saint Joseph,MI,Ophthalmology,12,786.0,324.0,20539.83,26.13
+1003016957,Mathur,Shishir,Glastonbury,CT,Interventional Cardiology,35,2110.0,505.0,447765.81000000006,212.21
+1003017906,Burzell,Linden,Oceanside,CA,Family Practice,83,4030.0,1032.0,155563.75999999998,38.6
+1003018086,Quesada,Mario,Brownsville,TX,Orthopedic Surgery,9,564.0,438.0,8783.33,15.57
+1003018136,Jackson,Angela,Fayetteville,NC,Physician Assistant,70,2158.0,417.0,274551.43,127.22
+1003020256,Lalehzari,Armin,Bayside,NY,Dentist,1,12.0,12.0,21.92,1.83
+1003020264,Hennessy,Sara,Culpeper,VA,General Surgery,6,109.0,56.0,4037.91,37.05
+1003022609,Ortiz,Jaime,Bakersfield,CA,Psychiatry & Neurology,20,626.0,67.0,17934.909999999996,28.65
+1003022708,Deshmukh,Anand,Council Bluffs,IA,Interventional Cardiology,53,5902.0,1729.0,1510002.46,255.85
+1003024415,Nguyen,Huong Thi,San Jose,CA,Dentist,1,13.0,13.0,65.52,5.04
+1003024894,Necci,Michael,Alliance,OH,Orthopedic Surgery,8,389.0,230.0,6591.879999999999,16.95
+1003027160,Addvensky,Laurie,Ridgewood,NJ,Dentist,1,11.0,,12.71,1.16
+1003028861,Dale,Matthew,Rogers,MN,Dentist,1,21.0,18.0,57.41,2.73
+1003030750,Schloesser,Bretton,Ypsilanti,MI,Hospitalist,2,25.0,,167.97,6.72
+1003031188,Schultz,Howard,Mayfield Hts,OH,Physician Assistant,10,276.0,270.0,2089.3399999999997,7.57
+1003031212,Kayali,Fadi,Sarasota,FL,Hematology-Oncology,72,2794.0,753.0,4689414.78,1678.39
+1003007980,Bernal,Juan,Birmingham,AL,Interventional Cardiology,60,5278.0,1456.0,1118044.8300000003,211.83
+1003008111,Easterlin,Marie,Brunswick,GA,Obstetrics & Gynecology,12,433.0,104.0,34763.83000000001,80.29
+1003011818,Carlish,Robert,Danville,VA,Dentist,2,27.0,,566.38,20.98
+1003012154,Reutter,Mark,Media,PA,Emergency Medicine,10,227.0,211.0,1823.98,8.04
+1003012212,Gaponiuk,Mark,Vero Beach,FL,Dentist,1,38.0,34.0,84.54,2.22
+1003012840,Shaw-Dressler,Sarah,Tulsa,OK,Cardiology,41,3155.0,626.0,535092.22,169.6
+1003014705,Jindal,Ankur,Huntsville,AL,Endocrinology,44,6820.0,2029.0,2724417.8500000006,399.47
+1003014762,Wharton,Joshua,Guntersville,AL,Dermatology,27,1182.0,519.0,689544.79,583.37
+1003015207,Swaney,Robert,Newburgh,IN,Hematology-Oncology,14,360.0,57.0,538806.8099999999,1496.69
+1003015215,Tin,Maung,South San Francisco,CA,Internal Medicine,3,43.0,,1114.88,25.93
+1003000126,Enkeshafi,Ardalan,Bethesda,MD,Internal Medicine,2,32.0,32.0,6642.27,207.57
+1003002049,Srinivasan,Lakshmi,Fremont,CA,Endocrinology,27,1371.0,275.0,627724.0200000001,457.86
+1003002627,Kadiyala,Samatha,Lake Jackson,TX,Obstetrics & Gynecology,10,604.0,391.0,77556.77999999997,128.41
+1003005547,Do,Sean,Chesapeake,VA,Dentist,1,15.0,11.0,98.9,6.59
+1003005729,Walnoha,Wade,Westerville,OH,Physician Assistant,5,121.0,121.0,568.58,4.7
+1003016726,Ortiz,Emily,Luquillo,PR,Pharmacist,4,297.0,287.0,66292.67,223.21
+1003019902,Acosta,Lealani,Nashville,TN,Neurology,17,836.0,178.0,37144.59,44.43
+1003021825,Gallo,Gary,Naples,FL,Orthopedic Surgery,3,52.0,37.0,632.9000000000001,12.17
+1003022013,Chen,Merry,Houston,TX,Neurology,9,284.0,75.0,13022.660000000002,45.85
+1003023029,Kasahara,Takehiro,New York,NY,Oral Surgery (Dentist only),5,205.0,190.0,747.6000000000001,3.65
+1003023771,Bromley,Matthew,Newark,OH,Emergency Medicine,6,150.0,148.0,964.3499999999999,6.43
+1003024944,De Leon,Jose,Decatur,TX,Physician Assistant,31,610.0,166.0,13402.239999999996,21.97
+1003026238,Gray,Wendy,Framingham,MA,Internal Medicine,31,1032.0,416.0,13695.160000000003,13.27
+1003026998,Bonadeo,David,Burton,MI,Dentist,2,91.0,53.0,199.41,2.19
+1003027038,Nguyen,Ninh,Houston,TX,Otolaryngology,22,2121.0,1331.0,43808.840000000004,20.65
+1003027301,Butt,Ahmed,Fredericksburg,VA,Allergy/ Immunology,11,389.0,90.0,40960.10999999999,105.3
+1003027319,An,Chong,Honolulu,HI,Certified Clinical Nurse Specialist,3,41.0,,629.69,15.36
+1003030081,Ferriola,Jeannine,Brooklyn,NY,Dentist,1,31.0,24.0,63.18,2.04
+1003011834,Sniadanko,Mark,Oregon,OH,Emergency Medicine,6,143.0,137.0,533.83,3.73
+1003012402,Chittaphong,Lam,San Diego,CA,Dentist,2,127.0,121.0,1131.22,8.91
+1003012592,Mccord,Timothy,Lawrence,KS,Psychiatry,4,67.0,,9202.42,137.35
+1003013269,Chelson,Jillian,Santa Cruz,CA,Physician Assistant,21,525.0,118.0,77187.58,147.02
+1003013335,Sarti,Juan,Stockton,CA,Anesthesiology,3,130.0,60.0,1800.6399999999999,13.85
+1003015066,Eidahl,Jason,Akron,OH,Emergency Medicine,3,63.0,62.0,239.93,3.81
+1003002817,Iglesias,Nayvis,Doral,FL,Family Practice,194,18272.0,5587.0,993576.6300000002,54.38
+1003005075,Vu,Tom,Sherman Oaks,CA,Dentist,1,22.0,18.0,82.75,3.76
+1003006149,Gamboa,Stephen,Chapel Hill,NC,Family Practice,3,35.0,35.0,277.25,7.92
+1003006198,Cinski,Laura,Fairfax,VA,Neurology,22,1095.0,183.0,670321.4,612.17
+1003006552,Quinonez,Alner,Fort Meade,FL,Family Practice,150,11539.0,3425.0,890259.14,77.15
+1003018672,Mccarthy,Thomas,Waterbury,CT,Dentist,1,16.0,13.0,37.63,2.35
+1003019498,Raser-Schramm,Jonathan,Newark,DE,Neurology,1,17.0,,169.65,9.98
+1003019977,Suris,Dharma,Ponce,PR,Psychiatry & Neurology,28,3510.0,1054.0,34125.25,9.72
+1003020041,Grifa,Margaret,Gainesville,GA,Family Practice,74,2187.0,629.0,158420.94,72.44
+1003023235,Lee,Catherine,Royal Oak,MI,Physician Assistant,29,1241.0,527.0,179349.81000000003,144.52
+1003024811,Hamaker,Lisa,Collegeville,PA,Endocrinology,38,2543.0,501.0,2745803.66,1079.75
+1003025511,Collier,Melissa,Boone,NC,Pediatric Medicine,27,736.0,234.0,66242.9,90.0
+1003028036,Isaacs,John,Nicholasville,KY,Dentist,1,22.0,20.0,42.15,1.92
+1003029182,Kirkendol,Troy,Jackson,TN,Pharmacist,3,81.0,75.0,18282.45,225.71
+1003030040,Van Steyn,Marlo,Upper Arlington,OH,Hand Surgery,5,102.0,72.0,251.25,2.46
+1003030586,Ksheersagar,Pankaj,Worcester,MA,Family Practice,2,139.0,139.0,678.9300000000001,4.88
+1003031261,Rubright,James,Nashville,TN,Hand Surgery,5,139.0,92.0,684.0799999999999,4.92
+1003007683,Turock,Melanie,Bethlehem,PA,Emergency Medicine,3,38.0,38.0,230.08,6.05
+1003008285,Applegate,Monie,Lancaster,NY,Dentist,1,19.0,13.0,57.51,3.03
+1003009358,Kodumuri,Vamsi,Orlando,FL,Interventional Cardiology,24,955.0,285.0,112642.70000000001,117.95
+1003010133,Lepley,Jon,Lancaster,PA,Family Practice,57,1620.0,508.0,80717.27999999997,49.83
+1003013723,Fields,Justin,Norman,OK,Internal Medicine,139,7541.0,1849.0,699524.9299999998,92.76
+1003014077,Pittman,Larry,Muskogee,OK,Podiatry,5,112.0,23.0,1930.31,17.23
+1003014184,Beers,Adam,Springfield,MN,Dentist,3,124.0,81.0,448.58000000000004,3.62
+1003015421,Dhevan,Vijian,Harlingen,TX,General Surgery,3,406.0,397.0,1235.23,3.04
+1003015686,Blume,Deborah,Springfield,MA,Physician Assistant,47,2135.0,626.0,62615.52999999999,29.33
+1003000167,Escobar,Julio,Dayton,NV,Dentist,2,60.0,50.0,125.22,2.09
+1003001256,Caragol,Jennifer,Evans,CO,Family Practice,17,334.0,11.0,22293.249999999996,66.75
+1003001645,Trivedi,Vinod,Sacramento,CA,Infectious Disease,28,831.0,88.0,789061.29,949.53
+1003002361,King,Michael,Woodbridge,VA,Dentist,1,23.0,16.0,43.8,1.9
+1003003641,Partnoff,Ryan,Pasadena,CA,Dentist,2,35.0,15.0,339.24,9.69
+1003004839,Darnell,Beverly,Kensington,MD,Internal Medicine,59,3055.0,2400.0,92011.88999999998,30.12
+1003007055,Howard,Tiffany,West Columbia,SC,Physical Medicine and Rehabilitation,4,115.0,61.0,1238.18,10.77
+1003015884,Gazzola,Anthony,North Kingstown,RI,Dentist,3,53.0,52.0,265.29,5.01
+1003017690,Mackey,John,Lexington,KY,Optometry,1,12.0,,8972.9,747.74
+1003017732,Trom,Rachael,Bismarck,ND,Nurse Practitioner,1,24.0,,478.3,19.93
+1003018763,Boyd,Alysse,Concord Township,OH,Physician Assistant,3,44.0,,654.49,14.87
+1003019563,Frank,John,Montrose,CO,Internal Medicine,26,1069.0,378.0,230365.95999999996,215.5
+1003021916,Larva,Jeremy,Chicago,IL,Physician Assistant,8,330.0,154.0,3037.7400000000002,9.21
+1003022500,Sundararajan,Venkatesh,Horsham,PA,Pain Management,23,2027.0,389.0,93605.8,46.18
+1003022880,Wang,James,Santa Ana,CA,Dentist,2,53.0,45.0,140.47,2.65
+1003023276,Jarrell,Shelby,Albuquerque,NM,Sports Medicine,3,58.0,50.0,482.5,8.32
+1003024399,Sanchez,George,Delray Beach,FL,Dentist,1,30.0,25.0,85.91,2.86
+1003025347,Varnado,Anjanette,Greensburg,LA,Family Practice,163,11718.0,1978.0,748776.8699999999,63.9
+1003025438,Hussain,Ayesha,Chicago,IL,Family Practice,15,321.0,30.0,17529.76,54.61
+1003025776,Wasik,Theodore,Lexington,MA,Psychiatry & Neurology,5,68.0,,1096.3700000000001,16.12
+1003025792,Natour,Mazen,New York,NY,Dentist,3,60.0,42.0,373.58,6.23
+1003027186,Spigle,Denise,Glen Allen,VA,Nurse Practitioner,3,49.0,,467.90000000000003,9.55
+1003027558,Fong,Linda,Los Angeles,CA,Internal Medicine,32,1979.0,723.0,378401.04000000015,191.21
+1003027582,Grant,Michael,Minot,ND,Radiation Oncology,4,103.0,17.0,788.3100000000001,7.65
+1003028200,Fried,Justin,Maplewood,NJ,Dentist,1,19.0,17.0,50.45,2.66
+1003030248,Austria,Mark,Highland Heights,OH,Dentist,1,13.0,12.0,35.9,2.76
+1003030545,Midkiff,David,Lubbock,TX,Dentist,1,35.0,28.0,91.98,2.63
+1003009630,Singletary,Robert,Auburn,NY,Emergency Medicine,7,157.0,156.0,724.27,4.61
+1003010307,Stone,Jennifer,Roanoke Rapids,NC,Family Practice,20,308.0,139.0,11711.339999999998,38.02
+1003010539,Stewart,Richard,Fort Thomas,KY,Emergency Medicine,8,155.0,155.0,649.1500000000001,4.19
+1003011438,Holland,Christopher,Altoona,PA,Physician Assistant,7,95.0,84.0,548.42,5.77
+1003011826,Poles,Bilus,Chicago,IL,Dentist,3,57.0,48.0,205.59,3.61
+1003012014,Scarfo,Keith-Austin,Providence,RI,Anesthesiology,10,825.0,288.0,8841.61,10.72
+1003013160,Grabenstein,William,Clarksville,TN,Family Practice,106,5538.0,1047.0,209696.12,37.86
+1003000480,Rothchild,Kevin,Aurora,CO,General Surgery,1,13.0,,652.8,50.22
+1003003054,Wyble,John,Monroeville,PA,Dentist,1,50.0,34.0,156.55,3.13
+1003003336,Nagy,Attila,Bucyrus,OH,Dentist,1,11.0,,83.03,7.55
+1003006115,Durham,Benjamin,Thomaston,GA,Physician Assistant,8,624.0,431.0,4599.0199999999995,7.37
+1003006487,Szeto,Cindy,Roseville,CA,Dentist,1,14.0,14.0,92.54,6.61
+1003006750,Kane,Frederick,Miami,FL,Dentist,1,15.0,14.0,69.6,4.64
+1003016148,Micheli,Gregory,Grand Junction,CO,Dentist,7,388.0,259.0,2119.86,5.46
+1003016361,Jacquinot,Christopher,Pittsburg,KS,Optometry,16,617.0,132.0,132708.69,215.09
+1003017682,Akhtar,Nauman,Leesburg,VA,Orthopedic Surgery,9,320.0,213.0,8647.7,27.02
+1003019019,Dudney,Blonie,Florissant,MO,Ophthalmology,13,1024.0,367.0,46326.380000000005,45.24
+1003019423,Marx,Julie,Liberty,MO,Internal Medicine,4,57.0,30.0,441.13,7.74
+1003019613,Stefan,Delia,Fishkill,NY,Endocrinology,42,3334.0,836.0,2132130.86,639.51
+1003020132,Bursich,Thomas,Mc Kean,PA,Dentist,3,76.0,56.0,285.73,3.76
+1003021957,Newberry,Eddy,Glasgow,KY,Dentist,3,141.0,83.0,296.37,2.1
+1003023060,Musgrave,Ethan,Cincinnati,OH,Neuropsychiatry,6,86.0,,20306.78,236.13
+1003025727,Parker,Catherine,Bristol,VA,Nurse Practitioner,84,3262.0,550.0,329743.55,101.09
+1003030651,Bilal,Salva,Bedford,NH,Family Practice,74,2634.0,508.0,143969.05999999994,54.66
+1003030669,Nimoh,Phygenia,Chester,NJ,Nurse Practitioner,7,153.0,41.0,1096.35,7.17
+1003007907,Tavan,Emmanuel,Portland,OR,Pulmonary Disease,22,1468.0,370.0,1124049.2300000002,765.7
+1003009424,Cadan,Alex,Bridgeport,CT,Physician Assistant,18,1064.0,392.0,133883.78,125.83
+1003009804,Volk,Jill,Wakefield,RI,Emergency Medicine,1,12.0,12.0,34.78,2.9
+1003010703,Brindley,Mace,Temple,TX,Otolaryngology,1,15.0,,139.97,9.33
+1003011214,Bajaj,Bhavandeep,Baltimore,MD,Internal Medicine,174,11080.0,2634.0,1182862.9200000002,106.76
+1003012113,Nunes,Wendy,Saint Croix Falls,WI,Urology,21,1538.0,548.0,197369.99000000002,128.33
+1003012857,Hussainy,Mirwais,Santa Ana,CA,Oral Surgery (Dentist only),5,449.0,397.0,2621.24,5.84
+1003013608,Byrne,Emily,Montpelier,VT,Nurse Practitioner,57,1759.0,217.0,142033.15999999997,80.75
+1003014549,Hicks,Kristin,West Palm Beach,FL,Psychiatry & Neurology,6,86.0,,1776.52,20.66
+1003014853,Kray,Sarah,Loveland,CO,Physician Assistant,3,36.0,,12249.369999999999,340.26
+1003015348,Reed,Yolonda,Concord,AR,Nurse Practitioner,84,3003.0,804.0,128025.83999999998,42.63
+1003015447,Parnham,Ryan,Peoria,IL,Nurse Practitioner,9,243.0,63.0,46860.47,192.84
+1003001371,Kanter,David,Syracuse,NY,Physical Medicine and Rehabilitation,11,523.0,57.0,64732.32,123.77
+1003003062,Walizada,Fatima,Boise,ID,Pharmacist,1,19.0,19.0,5735.62,301.87
+1003003955,Mccarthy,Michelle,Buffalo,NY,Physician Assistant,2,45.0,42.0,132.5,2.94
+1003005034,Staggers,Misti,Newark,OH,Certified Clinical Nurse Specialist,91,3796.0,1438.0,198013.94999999995,52.16
+1003006107,Al-Saab,Saad,Tomball,TX,Cardiology,8,162.0,14.0,14574.33,89.97
+1003006602,Nasajpour,Hossein,Laurel,MS,Plastic and Reconstructive Surgery,3,268.0,233.0,542.62,2.02
+1003007022,Gupta,Mamta,Dallas,TX,Internal Medicine,1,15.0,,87.92,5.86
+1003015736,Pedres,Maureen,Grand Rapids,MI,Internal Medicine,1,11.0,11.0,74.73,6.79
+1003015785,Rogers,Ryan,New York,NY,Ophthalmology,16,854.0,433.0,159212.89999999997,186.43
+1003017302,Kurylo,Pawel,Searcy,AR,Psychiatry,36,1822.0,198.0,133914.22,73.5
+1003017419,Kahn,Anthony,Howell,MI,Dentist,2,95.0,56.0,207.08,2.18
+1003017971,Tweet,Matthew,Sacramento,CA,Orthopedic Surgery,2,201.0,170.0,1405.65,6.99
+1003022641,Mazhar,Danish,Troy,MI,Family Practice,2,34.0,34.0,220.63,6.49
+1003025537,Clapper,Michael,Palm Springs,CA,Dentist,1,37.0,25.0,103.64,2.8
+1003025743,Gandhi,Nainesh,Fontana,CA,Cardiology,24,1552.0,555.0,98987.03000000001,63.78
+1003029828,Burris,Michael,Austin,TX,Orthopedic Surgery,2,41.0,31.0,344.51,8.4
+1003029836,Mueller,Thomas,Linwood,NJ,Urology,31,2641.0,1008.0,321386.63999999984,121.69
+1003010406,Ramaswamy,Ravishankar,New York,NY,Geriatric Medicine,51,1959.0,410.0,167675.64999999994,85.59
+1003011404,Mccoppin,Holly,Loveland,CO,Dermatology,11,377.0,214.0,6156.91,16.33
+1003012410,Tindoc,Lorelane,Pompton Plains,NJ,Family Practice,127,6615.0,1715.0,606547.0000000001,91.69
+1003012493,Gilmore,Carl,Albuquerque,NM,Orthopedic Surgery,7,460.0,369.0,5324.49,11.57
+1003013137,Brant,Meghan,Hastings,MN,Physician Assistant,8,287.0,175.0,6972.219999999999,24.29
+1003013616,Woschkolup,Kathleen,Greenville,SC,Neurology,48,4362.0,1065.0,2496267.3499999996,572.28
+1003000423,Velotta,Jennifer,Mentor,OH,Obstetrics & Gynecology,3,73.0,22.0,3894.96,53.36
+1003001363,Stevens,Charles,El Centro,CA,Anesthesiology,44,10443.0,2016.0,634219.36,60.73
+1003001462,Wolski,Michal,Waxahachie,TX,Radiation Oncology,6,87.0,,1005.51,11.56
+1003003153,Morrison,Laura,Seattle,WA,Dermatology,10,394.0,200.0,179498.41999999998,455.58
+1003004540,Cabanellas,Jennine,Wellington,FL,Ophthalmology,30,7177.0,3334.0,971580.5999999999,135.37
+1003005661,Oketokun,Adefolaju,Washington,DC,General Practice,6,79.0,,1224.25,15.5
+1003007311,Black,Michael,Spartanburg,SC,Physician Assistant,12,363.0,325.0,2335.2299999999996,6.43
+1003016270,Muthukrishnan,Vijai,Bristol,CT,Hospitalist,116,6080.0,1603.0,477418.08999999985,78.52
+1003016536,Van Leeuwen,Adam,Salt Lake City,UT,Dentist,1,21.0,15.0,68.84,3.28
+1003019720,Maust,Nathan,Fishersville,VA,Emergency Medicine,6,98.0,87.0,377.73999999999995,3.85
+1003019910,Min,Jonathan,Matawan,NJ,Dentist,5,364.0,273.0,1948.7,5.35
+1003024183,Parayuelos,Yolanda,Hialeah,FL,Dentist,2,31.0,14.0,89.11,2.87
+1003027509,Querry,Amanda,Bangor,ME,Obstetrics & Gynecology,2,27.0,,921.04,34.11
+1003027517,Midstokke,Steven,Bismarck,ND,Dentist,1,46.0,30.0,76.14,1.66
+1003027947,Chan,Hoi,Tulsa,OK,Emergency Medicine,11,289.0,287.0,2144.39,7.42
+1003028556,Heidari,Neda,Oxnard,CA,Neurology,69,5898.0,1195.0,2960945.2099999986,502.03
+1003029125,Carter-Kelly,Staci,Plattsburgh,NY,Physician Assistant,1,11.0,,134.43,12.22
+1003008418,Cuartas,Sandra,Hialeah,FL,Dentist,3,82.0,73.0,246.03,3.0
+1003008715,Hinson,Janelle,Columbia,SC,Physician Assistant,24,1899.0,497.0,1239707.7600000002,652.82
+1003010786,Savoie,Jeri,Amsterdam,NY,Nurse Practitioner,110,5304.0,1171.0,436507.80000000005,82.3
+1003011859,Morris,Melanie,Birmingham,AL,General Surgery,3,59.0,57.0,209.7,3.55
+1003012428,Patel,Viral,Crittenden,KY,Family Practice,158,14267.0,4401.0,803358.3499999999,56.31
+1003012766,Kano,Zachary,Brookline,MA,Dentist,1,25.0,23.0,75.1,3.0
+1003000746,Gallegos,Mike,Placitas,NM,Pharmacist,2,55.0,50.0,14030.59,255.1
+1003000936,Stellingworth,Mark,Hartsville,SC,Cardiology,26,1247.0,378.0,133672.95,107.2
+1003002320,Eklund,D.,Pearl,MS,Dentist,4,60.0,29.0,250.92000000000002,4.18
+1003003856,Santiago,Cynthia,Port Jefferson Station,NY,Family Practice,61,3237.0,807.0,40088.35,12.38
+1003005836,Leasure,Emily,Rochester,MN,Internal Medicine,48,1626.0,262.0,81100.90000000001,49.88
+1003017005,Seifert,Valerie,La Porte,IN,Dentist,1,47.0,25.0,111.69,2.38
+1003017021,Lim,Andrew,Jacksonville,FL,Emergency Medicine,2,28.0,28.0,159.02,5.68
+1003018128,Seaman,Renee,Richmond,VA,Nurse Practitioner,1,30.0,30.0,83.24,2.77
+1003020116,Simpson,Matthew,Springfield,MO,General Surgery,1,16.0,,71.98,4.5
+1003021734,Fisher,Gerald,Johnstown,PA,Dentist,5,419.0,289.0,1425.1999999999998,3.4
+1003022120,Vieira,Maureen,Modesto,CA,Obstetrics & Gynecology,3,96.0,17.0,2919.47,30.41
+1003025032,El Abiad,Rami,Iowa City,IA,Gastroenterology,6,257.0,71.0,3060.56,11.91
+1003027483,Borodatcheva,Maria,Ellicott City,MD,Internal Medicine,16,512.0,101.0,6202.530000000001,12.11
+1003028762,Blossom,Eddye,Monroe,LA,Obstetrics & Gynecology,16,490.0,13.0,7971.119999999999,16.27
+1003029372,Tanagho,Youssef,Coronado,CA,Urology,5,220.0,77.0,40375.91,183.53
+1003030941,Carter,Stanley,Atlanta,GA,Dentist,2,30.0,12.0,87.67,2.92
+1003007964,Kramer,Olga,Charlotte,NC,Physician Assistant,5,94.0,93.0,475.07,5.05
+1003012352,Boots,Carrie,Fort Wayne,IN,Nurse Practitioner,17,361.0,177.0,48819.08,135.23
+1003013384,Osleber,Michael,Little Rock,AR,Dermatology,7,208.0,138.0,2816.32,13.54
+1003013392,Ratchford,Erik,Grand Rapids,MI,Urology,24,1507.0,714.0,210013.38,139.36
+1003013756,Phung,Andy,High Point,NC,Family Practice,33,3494.0,492.0,237144.32999999996,67.87
+1003013970,Hershberger,Jennifer,Greenwood,SC,Ophthalmology,19,1933.0,724.0,406533.80999999994,210.31
+1003015140,Bauer,Jenny,St Louis Park,MN,Nurse Practitioner,1,11.0,,22.75,2.07
+1003015157,Commons,Bradford,Dallas,TX,Emergency Medicine,3,37.0,37.0,121.25,3.28
+1003015173,Beauchamp Bruno,Mayra,Manchester,NH,Dermatology,41,1560.0,676.0,1453315.33,931.61
+1003015314,Bradley,Michelle,Fargo,ND,Family Practice,64,2851.0,520.0,143087.24000000002,50.19
+1003000597,Kim,Dae,Tulsa,OK,Urology,17,1828.0,921.0,206380.13000000003,112.9
+1003000902,Lohano,Jaivanti,Louisville,KY,Family Practice,119,7225.0,1568.0,364502.31,50.45
+1003001207,Gorji,Niloo,Tolland,CT,Dentist,2,44.0,27.0,612.41,13.92
+1003004201,Philbrick,Natalie,Corpus Christi,TX,Internal Medicine,119,6734.0,1661.0,868184.1700000002,128.93
+1003006396,Rush,Michelle,Memphis,TN,Nurse Practitioner,34,778.0,78.0,308486.9,396.51
+1003007279,Williams,Jennifer,Yakima,WA,Physician Assistant,17,696.0,394.0,269258.01000000007,386.86
+1003016098,Lousia Weinberger,Stephanie,West Bloomfield,MI,Physician Assistant,4,63.0,,14476.359999999999,229.78
+1003017112,Sancassani,Rhea,Miami,FL,Internal Medicine,24,656.0,122.0,137056.24,208.93
+1003019043,Goeke,Kathryn,Lakewood,CO,Family Practice,9,126.0,89.0,8752.66,69.47
+1003019936,Kwok,Joseph,Pittsburgh,PA,Physical Medicine and Rehabilitation,19,730.0,166.0,24680.719999999998,33.81
+1003020660,Tierney,Shannon,Fishersville,VA,General Surgery,1,13.0,,179.15,13.78
+1003021114,Ayuso,Rosalia,Forest Hills,NY,Allergy/ Immunology,16,1269.0,358.0,183948.33999999997,144.96
+1003024746,Bevis,Kerri,Opelika,AL,Gynecological Oncology,19,634.0,247.0,1071181.8,1689.56
+1003026055,Phadke,Radhika,Boca Raton,FL,Endocrinology,32,3491.0,768.0,1428455.98,409.18
+1003026857,Lever,Keith,Midvale,UT,Dentist,1,66.0,51.0,210.05,3.18
+1003027699,Ianiro,Staci,Austin,TX,Dentist,2,66.0,63.0,347.78999999999996,5.27
+1003028812,Dawson,Christopher,Newport News,VA,Physical Medicine and Rehabilitation,13,750.0,183.0,9356.18,12.47
+1003029646,Tenggardjaja,Christopher,Cleveland,OH,Urology,18,1739.0,799.0,536436.1900000001,308.47
+1003007816,Gupta,Arusha,Silver Spring,MD,Ophthalmology,14,814.0,273.0,188017.31,230.98
+1003009861,Banna,Moustafa,Peoria,AZ,Cardiology,56,4315.0,1555.0,1163265.6900000004,269.59
+1003010349,Shaya,Wissam,Jacksonville,FL,Family Practice,94,3955.0,1197.0,268763.98000000004,67.96
+1003010448,Setti,Carlos,New Orleans,LA,Dentist,3,159.0,141.0,505.91999999999996,3.18
+1003011339,Jimenez,Lincoln,Pensacola,FL,Neurosurgery,3,39.0,,528.77,13.56
+1003013236,Ostaszewski,Mary,Sugar Hill,GA,Nurse Practitioner,99,5717.0,2659.0,330903.24999999994,57.88
+1003013673,Kretchman,Erica,Richmond,IN,Endocrinology,65,7261.0,2146.0,4589214.8,632.04
+1003002718,La,Trang,Oakland,CA,Radiation Oncology,2,27.0,,708.38,26.24
+1003004573,Osetsky,Joanne,Seattle,WA,Nurse Practitioner,1,13.0,,98.32,7.56
+1003015850,Madhavan,Sethu,Columbus,OH,Nephrology,10,296.0,32.0,2597.99,8.78
+1003016833,Randolph,Laura,Ramsey,NJ,Dentist,1,19.0,13.0,33.73,1.78
+1003016940,Nipper,Nicole,Rochester,MN,Nurse Practitioner,3,51.0,13.0,13078.83,256.45
+1003017369,Mansoor,Shaheen,Saint Louis,MO,Psychiatry,12,281.0,,3954.2199999999993,14.07
+1003017641,Cottone,Dawn,Staten Island,NY,Physician Assistant,1,17.0,16.0,118.03,6.94
+1003017666,Nitzel,Cory,Ventura,CA,Cardiology,19,752.0,129.0,122865.64,163.39
+1003018243,Lehman,Erin,West Des Moines,IA,Obstetrics & Gynecology,1,21.0,,1460.72,69.56
+1003019340,Baros,Evagelia,Tigard,OR,Internal Medicine,92,5389.0,1305.0,348025.12,64.58
+1003019571,Sehgal,Rajesh,Winter Park,FL,Hematology,21,1095.0,363.0,1307879.37,1194.41
+1003019811,Lam,Erek,Pittsburgh,PA,Neurology,52,2950.0,623.0,303914.02,103.02
+1003020496,Winters,Amanda,West Burlington,IA,Psychiatry,5,68.0,,1247.8999999999999,18.35
+1003021700,Guerra,Susan,Linwood,NJ,Nurse Practitioner,9,319.0,161.0,5950.82,18.65
+1003022807,Dabramo,Catherine,Cleveland,OH,Emergency Medicine,2,35.0,35.0,107.67,3.08
+1003027269,Lunsford,Lee,Dallas,TX,Anesthesiology,1,14.0,,25.04,1.79
+1003027764,Buck,Tondre,Spartanburg,SC,Medical Oncology,31,1381.0,299.0,8248016.5,5972.5
+1003030156,Eid,Mohamed,Norcross,GA,Optometry,4,60.0,14.0,31769.3,529.49
+1003030396,Curtis,Neal,Spokane,WA,Oral Surgery (Dentist only),4,365.0,281.0,1326.3899999999999,3.63
+1003030420,Loftus,Shamus,Port Charlotte,FL,Dentist,2,102.0,81.0,311.71999999999997,3.06
+1003030628,Wernimont,Thomas,Ames,IA,Emergency Medicine,7,108.0,108.0,589.27,5.46
+1003011610,Ray,Alaka,Boston,MA,Internal Medicine,54,1984.0,393.0,165440.34999999998,83.39
+1003014051,Jackson,Jeffrey,Casa Grande,AZ,Optometry,18,2324.0,838.0,152278.71999999997,65.52
+1003015462,Chang,Chun,Modesto,CA,Emergency Medicine,20,571.0,565.0,3782.0899999999997,6.62
+1003002312,Hopkins,Patricia,Weymouth,MA,Rheumatology,71,2372.0,459.0,569165.8900000001,239.95
+1003003781,Choti,Supak,Burney,CA,Dentist,5,327.0,240.0,918.9900000000001,2.81
+1003005745,Dastgir,Jahannaz,New York,NY,Psychiatry & Neurology,1,16.0,,130169.12,8135.57
+1003007204,Yamani,Hussein,Conroe,TX,Cardiology,53,6635.0,2104.0,906649.72,136.65
+1003016718,Hrnack,Scott,Fort Worth,TX,Orthopedic Surgery,3,46.0,13.0,207.44,4.51
+1003018201,Jain,Rahul,Columbia,MO,Clinical Cardiac Electrophysiology,9,227.0,41.0,106768.44,470.35
+1003018748,Thomas,Brad,Little Rock,AR,Neurosurgery,15,1266.0,852.0,8718.33,6.89
+1003019514,Ellis,Brennan,Syracuse,NY,Emergency Medicine,2,24.0,24.0,109.58000000000001,4.57
+1003020785,Sensenig,Jeff,San Antonio,TX,Emergency Medicine,13,241.0,213.0,2037.4399999999998,8.45
+1003021973,Zhang,Alexandra,Akron,OH,Dermatology,12,948.0,728.0,7855.539999999999,8.29
+1003025271,Liu,Yinghui,Plano,TX,Internal Medicine,127,8291.0,3089.0,624235.4999999999,75.29
+1003025461,Garfield,Jamie,Philadelphia,PA,Internal Medicine,21,1090.0,197.0,912363.4699999999,837.03
+1003025974,Sherer,Robert,Great Falls,MT,Optometry,3,129.0,30.0,1584.13,12.28
+1003026410,Mummadi,Vijaya,Dallas,TX,Internal Medicine,28,616.0,210.0,63722.53,103.45
+1003028093,Beard,Julie,Cedar Rapids,IA,Emergency Medicine,3,42.0,28.0,344.92,8.21
+1003028440,Assadzadeh,Mohammadreza,Paoli,PA,Dentist,2,34.0,30.0,85.81,2.52
+1003029075,Wade,William,South Charleston,WV,Pulmonary Disease,30,2137.0,694.0,1506470.2999999996,704.95
+1003031378,Law,Evan,Farmington,UT,Physician Assistant,11,1093.0,348.0,190357.44999999998,174.16
+1003008855,Lee,Alisia,Exeter,CA,Physician Assistant,41,1507.0,231.0,171174.03000000003,113.59
+1003009580,Idicula,Mimi,Irving,TX,Nurse Practitioner,2,37.0,,16330.57,441.37
+1003010265,Hudak,Daniel,Hilo,HI,General Surgery,1,84.0,74.0,280.34,3.34
+1003010687,Perri,Anthony,Conroe,TX,Dermatology,25,4598.0,2477.0,117510.62999999999,25.56
+1003010844,Insana,Antonino,St Petersburg,FL,Emergency Medicine,4,75.0,71.0,308.28000000000003,4.11
+1003010943,Koshy,Anoopa,Chicago,IL,Endocrinology,26,2419.0,601.0,887272.1599999999,366.79
+1003011057,Bhutia,Namgyal,Astoria,NY,Psychiatry & Neurology,12,281.0,46.0,2234.5,7.95
+1003012642,Mazloom,Narges,Bethlehem,PA,Otolaryngology,14,1142.0,672.0,21814.579999999998,19.1
+1003015181,Papsin,Matthew,Rochester Hills,MI,Dentist,2,60.0,49.0,148.09,2.47
+1003015280,Walsh,Katherine,Jacksonville,FL,Physician Assistant,1,11.0,,5859.47,532.68
+1003004318,Nordahl,Gwen,Fargo,ND,Physician Assistant,2,23.0,,202.48,8.8
+1003004920,Nguyen,Nam,San Jose,CA,Dentist,1,13.0,,47.29,3.64
+1003006800,Mena,Bridgit,Baltimore,MD,Physician Assistant,7,464.0,203.0,3860.3900000000003,8.32
+1003016304,Snyder,John,York,PA,Optometry,18,1067.0,320.0,173517.49000000002,162.62
+1003017104,Luther,Charles,Middleburg Heights,OH,Psychiatry,22,631.0,,91601.29999999999,145.17
+1003017807,Barnes Ii,William,Cleveland,OH,Oral Surgery (Dentist only),5,354.0,300.0,1365.25,3.86
+1003018821,Baccari,Mario,Omaha,NE,Specialist,2,22.0,,76.24,3.47
+1003020413,Batty,George,Sanford,ME,Hematology-Oncology,13,208.0,25.0,266943.94,1283.38
+1003020504,Punsalan,Tricia,Conroe,TX,Family Practice,60,2331.0,704.0,82294.69000000002,35.3
+1003020645,Ilahi,Marium,Omaha,NE,Endocrinology,42,4643.0,1077.0,2778243.1799999997,598.37
+1003020793,Beninato,Joseph,Methuen,MA,Dentist,1,11.0,,30.46,2.77
+1003022245,Cook,Traci,Langhorne,PA,Obstetrics & Gynecology,11,367.0,104.0,29552.9,80.53
+1003027905,Patil,Shashikant,Athens,GA,Neurosurgery,9,297.0,158.0,2662.39,8.96
+1003029026,Kim,Yu Hyon,Cleveland,OH,Ophthalmology,18,2594.0,910.0,344642.62,132.86
+1003030685,Sobh,Mohamad,Dearborn,MI,Cardiology,59,5933.0,1678.0,775104.6600000001,130.64
+1003008095,House,Robin,London,KY,Nurse Practitioner,44,2123.0,854.0,1378953.3099999998,649.53
+1003008244,Rajbhandari,Ruma,Boston,MA,Gastroenterology,5,157.0,101.0,2121.3199999999997,13.51
+1003009283,Solberg-Shankle,Heidi,Honolulu,HI,Emergency Medicine,4,119.0,118.0,2032.48,17.08
+1003010463,Burgart,Jennifer,Asheboro,NC,Family Practice,140,7910.0,2495.0,610307.3799999997,77.16
+1003012303,Mallek,Gregory,Mount Vernon,WA,Obstetrics & Gynecology,1,11.0,,4813.86,437.62
+1003012949,Patel-Raval,Pinecca,Cumming,GA,Podiatry,7,242.0,144.0,3311.9399999999996,13.69
+1003013210,Strand,Daniel,Charlottesville,VA,Gastroenterology,5,204.0,58.0,175683.84999999998,861.2
